@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>本机请求台 · 双向对讲机</title>
+  <path fill="#C8D4DE" d="M256 50 H323 C369 50 392 50 414 61 C430 69 443 82 451 98 C462 120 462 143 462 189 V323 C462 369 462 392 451 414 C443 430 430 443 414 451 C392 462 369 462 323 462 H189 C143 462 120 462 98 451 C82 443 69 430 61 414 C50 392 50 369 50 323 V189 C50 143 50 120 61 98 C69 82 82 69 98 61 C120 50 143 50 189 50 Z"/>
+  <g id="subject" stroke="#30312C" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" transform="rotate(-7 256 256)">
+    <path d="M188 195 L177 119 Q175 105 188 103 Q201 100 204 114 L222 188 Z" fill="#95627C"/>
+    <path d="M288 189 L290 163 Q292 154 303 155 L321 157 L320 191 Z" fill="#EBAC57"/>
+    <path d="M180 174 Q235 164 320 171 Q346 173 346 197 L345 360 Q344 390 317 395 Q260 406 201 397 Q180 393 176 366 L156 212 Q151 181 180 174 Z" fill="#95627C"/>
+    <path d="M182 206 Q249 194 320 202 L318 263 Q248 271 189 263 Z" fill="#FFF0CD"/>
+    <path d="M199 220 H251 M239 209 L252 220 L240 230 M303 244 H252 M264 232 L251 244 L263 254" fill="none" stroke-width="6"/>
+    <path d="M210 300 l14 3 M282 303 l14 -3" fill="none" stroke-width="8"/>
+    <path d="M222 339 H289 M229 357 H284" fill="none" stroke-width="8"/>
+  </g>
+</svg>

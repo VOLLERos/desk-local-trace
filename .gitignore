@@ -1,0 +1,11 @@
+.DS_Store
+config.local.sh
+.build/
+*.app/
+__pycache__/
+*.pyc
+tests/results/
+*.har
+*.pem
+*.key
+*.crt

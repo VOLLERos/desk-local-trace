@@ -1,0 +1,8 @@
+# Copy to config.local.sh for local signing and custom bundle settings.
+# Leaving SIGN_ID="-" performs an ad-hoc build suitable for local testing.
+
+SIGN_ID="-"
+BUNDLE_ID_PREFIX="io.github.volleros"
+BUNDLE_ID="${BUNDLE_ID_PREFIX}.desk-local-trace"
+# Optional: override Python 3.13 path if not auto-detected.
+# PYTHON_BIN="/opt/homebrew/opt/python@3.13/bin/python3.13"
